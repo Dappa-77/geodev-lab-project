@@ -4,7 +4,7 @@
 Which wards in Obio-Akpor LGA are furthest from a health facility, and how much of each ward lies beyond 2 km of one?
 
 ## What the pipeline does
-`month-03/week-14/pipeline.py` turns raw ward, facility and raster data into one analysis-ready ward dataset in five stages, using functions from `lga_tools.py`:
+`month-03/week-14/pipeline.py` turns raw ward, facility and raster data into one analysis-ready ward dataset in five stages, using functions from `my_lga_tools.py`:
 
 1. **Load:** read the ward polygons, facility points, facility register table and NDVI raster, refusing any layer that is empty or has no CRS.
 2. **Prepare:** reproject everything to EPSG:32632 (UTM 32N) and repair invalid geometry.
@@ -12,12 +12,12 @@ Which wards in Obio-Akpor LGA are furthest from a health facility, and how much 
 4. **Check:** log a warning if facilities fall outside every ward, if a percentage leaves 0 to 100, if register rows do not land in a ward, or if ward names repeat.
 5. **Export:** write a GeoPackage, a CSV, a map PNG and a log.
 
-`lga_tools.py` also holds three functions I wrote myself: `ward_number` (matches "Obio/Akpor 14" in the register to "Obward 14" in the ward layer), `classify_access` and `people_beyond` (ready for when a ward population table is added).
+`my_lga_tools.py` also holds three functions I wrote myself: `ward_number` (matches "Obio/Akpor 14" in the register to "Obward 14" in the ward layer), `classify_access` and `people_beyond` (ready for when a ward population table is added).
 
 ## How to run it
 1. Clone the repository and run `uv sync` to install the environment.
 2. Put the input files in place (see Inputs below).
-3. From the repository root: `uv run month-03/week-14/pipeline.py`
+3. From the repository root: `uv run month-03/week-14/my_pipeline.py`
 
 ## Inputs
 | File | Source | Notes |
