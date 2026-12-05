@@ -49,9 +49,9 @@ Across 17 wards and 111 facilities, access is good in most of the LGA: 13 wards 
 - **Seventeen wards is a small sample,** so patterns across wards are descriptive only.
 
 ## Weekly work
-- [Week 10](month-03/week-10/) GeoPandas
-- [Week 11](month-03/week-11/) CRS and spatial operations
-- [Week 12](month-03/week-12/) Rasters
-- [Week 13](month-03/week-13/) Batch processing
-- [Week 14](month-03/week-14/) Pipeline
+- [Week 10](week-10/) GeoPandas
+- [Week 11](week-11/) CRS and spatial operations
+- [Week 12](week-12/) Rasters
+- [Week 13](week-13/) Batch processing
+- [Week 14](week-14/) Pipeline
 
