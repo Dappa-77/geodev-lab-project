@@ -14,14 +14,19 @@ Which wards in Obio-Akpor LGA are furthest from a health facility, and how much 
 
 `lga_tools.py` also holds three functions I wrote myself: `ward_number` (matches "Obio/Akpor 14" in the register to "Obward 14" in the ward layer), `classify_access` and `people_beyond` (ready for when a ward population table is added).
 
+## How to run it
+1. Clone the repository and run `uv sync` to install the environment.
+2. Put the input files in place (see Inputs below).
+3. From the repository root: `uv run month-03/week-14/pipeline.py`
 
 ## Inputs
-| File Notes |
-|---|---|
-| `mydata/ObioAkpor.gpkg` | 17 wards, EPSG:4326, name column `wardname` |
-| `mydata/Hospital_in_obioakpor.gpkg`| 111 points, EPSG:4326 |
-| `mydata/Hospital_in_obioakpor.csv` | The same 111 facilities as a table | `ward` holds labels like "Obio/Akpor 14"; one row does not match any ward |
-| `data/processed/my_ndvi.tif` | EPSG:32632 |
+| File | Source | Notes |
+|---|---|---|
+|  `mydata/ObioAkpor.gpkg` | INEC ward boundaries (the layer's `source` field), 2019 | 17 wards, EPSG:4326, name column `wardname` |
+|  `mydata/Hospital_in_obioakpor.gpkg` | Health facility points, NHFR / GRID3 eHealth records, last updated 2024-11-11 | 111 points, EPSG:4326 |
+|  `mydata/Hospital_in_obioakpor.csv` | The same 111 facilities as a table | `ward` holds labels like "Obio/Akpor 14"; one row does not match any ward |
+| `data/processed/my_ndvi.tif` | week 12 | EPSG:32632 |
+
 
 ## Outputs
 | File | What it holds |
@@ -40,6 +45,13 @@ Across 17 wards and 111 facilities, access is good in most of the LGA: 13 wards 
 - **Nearest distance is measured from the ward centre,** which may sit far from where people live. The access class thresholds (1 km and 2.5 km) are my own choice, so Obward 9 is "Moderate" even though over half its area is beyond 2 km.
 - **All facilities count equally.** The 111 points mix facility types and many have unknown ownership; nothing here measures capacity, staffing or opening hours, and the records may be out of date.
 - **The register and the map disagree in places.** For example Obward 6 has 1 mapped facility but 5 in the register, and Obward 1 has 1 mapped against 3. One register row matches no ward. I used the mapped (spatial) counts for the distance indicators.
-- **NDVI describes vegetation, not access.** a ward mean hides variation inside the ward.
+- **NDVI describes vegetation, not access.** A ward mean hides variation inside the ward.
 - **Seventeen wards is a small sample,** so patterns across wards are descriptive only.
+
+## Weekly work
+- [Week 10](week-10/) GeoPandas
+- [Week 11](week-11/) CRS and spatial operations
+- [Week 12](week-12/) Rasters
+- [Week 13](week-13/) Batch processing
+- [Week 14](week-14/) Pipeline
 
