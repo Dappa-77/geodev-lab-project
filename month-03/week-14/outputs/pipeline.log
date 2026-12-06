@@ -1,0 +1,9 @@
+2026-12-05 16:44:53,615  INFO  Loaded 17 wards, 111 facilities, 111 register rows
+2026-12-05 16:44:53,627  INFO  Reprojected everything to EPSG:32632
+2026-12-05 16:44:53,881  INFO  Analysis complete
+2026-12-05 16:44:53,882  INFO  Check passed: all 111 facilities counted once
+2026-12-05 16:44:53,884  INFO  Check passed: every percentage is between 0 and 100
+2026-12-05 16:44:53,884  WARNING  Register has 111 rows but wards account for 110
+2026-12-05 16:44:53,887  INFO  Check passed: every ward name is unique
+2026-12-05 16:44:54,643  INFO  Wrote outputs to month-03\week-14\outputs
+2026-12-05 16:44:54,644  INFO  Pipeline finished in 1.2 seconds

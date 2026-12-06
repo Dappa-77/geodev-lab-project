@@ -1,0 +1,18 @@
+globalid,uniq_id,timestamp,editor,ward_name,wardcode,lganame,lgacode,statename,statecode,amapcode,status,source,urban,area_km2,facilities,nearest_km,pct_beyond_2km,mean_ndvi,register_total,public_facilities,access_class
+f5168ada-25bb-4b43-b9b1-6136f3e6eb76,499868,2019-03-16,oluseye.abraham,Obward 1,RVSRUM01,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,10.1,1,1.28,0.0,0.24,3,2,Moderate
+f9267ff6-4a3c-49f9-a4ad-57c21ab1d77f,499869,2019-03-16,oluseye.abraham,Obward 10,RVSRUM10,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,5.28,4,0.17,0.0,0.25,5,3,Good
+3f3b2814-d56b-4ab7-8b01-8dc7f30bce7b,499957,2019-03-16,oluseye.abraham,Obward 14,RVSRUM14,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,7.88,5,0.22,0.0,0.261,5,2,Good
+32f3ad91-3bd4-499b-8b28-fa7414a7af4a,500032,2019-03-16,oluseye.abraham,Obward 4,RVSRUM04,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,5.39,9,0.55,0.0,0.219,9,1,Good
+19524ac5-5586-4b91-9023-939e0e0d1cad,500033,2019-03-16,oluseye.abraham,Obward 8,RVSRUM08,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,14.35,12,0.31,0.0,0.236,10,1,Good
+42a09851-4012-4c6f-8c15-bb16d1ab95c5,500034,2019-03-16,oluseye.abraham,Obward 12,RVSRUM12,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,8.04,9,0.81,0.0,0.24,10,2,Good
+53bd0d9b-7974-469e-8357-e83d8e44bc7b,500035,2019-03-16,oluseye.abraham,Obward 7,RVSRUM07,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,5.47,3,0.51,0.0,0.263,1,0,Good
+91824941-74d4-4c17-ad3e-42dcfc389eaa,500036,2019-03-16,oluseye.abraham,Obward 15,RVSRUM15,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,13.81,12,1.03,0.0,0.19,11,1,Moderate
+a1428e33-9dab-4d36-8e2c-8a9599cab905,500037,2019-03-16,oluseye.abraham,Obward 5,RVSRUM05,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,7.6,9,0.18,0.0,0.216,7,1,Good
+a45c0c5b-e505-4afb-8209-6b0b6b599112,500038,2019-03-16,oluseye.abraham,Obward 2,RVSRUM02,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,21.55,4,0.43,0.1,0.294,4,1,Good
+b7e2084a-ae76-4286-a946-1ce850402a04,500039,2019-03-16,oluseye.abraham,Obward 11,RVSRUM11,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,17.44,12,0.47,0.0,0.264,11,1,Good
+fa2f3b91-f8eb-43a4-beb5-a15c80dbbd07,500040,2019-03-16,oluseye.abraham,Obward 17,RVSRUM17,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,14.46,10,0.75,0.0,0.233,10,2,Good
+fdb8bed7-aad4-4946-afa5-807ed8be211b,500041,2019-03-16,oluseye.abraham,Obward 6,RVSRUM06,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,0.72,1,0.32,0.0,0.191,5,3,Good
+4f306b31-2a7a-433e-a59a-4194dc08406f,496479,2019-03-16,oluseye.abraham,Obward 13,RVSRUM13,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,25.33,3,0.8,12.9,0.247,4,1,Good
+713175bf-5429-4e54-851c-9220d946ad91,494507,2019-03-16,oluseye.abraham,Obward 16,RVSRUM16,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,32.57,14,0.79,7.7,0.302,10,1,Good
+fee4b4cf-c8a4-4005-aa67-e02052556a8d,494511,2019-03-16,oluseye.abraham,Obward 3,RVSRUM03,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,Yes,51.05,2,2.94,58.1,0.309,2,1,Poor
+84f908d1-a1cf-4c67-95d4-d3e2b6d8f1bb,494610,2019-03-16,oluseye.abraham,Obward 9,RVSRUM09,Obio/Akpor,33015,Rivers,RI,NIE RVS RUM,Operational Placeholder,INEC,No,22.2,1,2.42,51.4,0.307,3,1,Moderate
